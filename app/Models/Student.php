@@ -22,7 +22,7 @@ class Student extends Model
         'street',
         'zipcode',
         'contact_number',
-        'email_address',
+        'email',
         'status'
     ];
 
